@@ -35,6 +35,7 @@ Links would be nice also and known minimum versions.
 - [X] Microsoft Windows
 - [X] Kubuntu
 - [X] Mac
+- [X] Debian 7 (Wheezy)
 - [ ] Other(Add your OS specs here)
 
 Bindings
