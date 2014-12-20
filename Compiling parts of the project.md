@@ -16,7 +16,8 @@ Start in the directory `home/your_user_name/`
 
 `./embroidermodder2`
 
-Note: The directory name from github can be whatever directory name you choose. It's not important to the project, only for you to keep track of source code directory.  Typing the quotation marks in "from github" allows you to use spaces in a file or directory name in terminal, and if not using spaces in the name they are not necessary.
+Note: The directory name "from github" can be whatever directory name you choose. It's not important to the project, only for you to keep track of source code directory.
+Note: Typing the quotation marks in "from github" allows you to use spaces in a file or directory name in terminal, and if not using spaces in the name they are not necessary.
 
 
 1) A little info on qmake: qmake generates the Makefiles, that is it's primary purpose. You shouldn't be modifying Makefiles themselves because every time you run qmake, it will wipe out any changes you have made. qmake is like CMake, scons, autotools, etc... in that respect. You can look into the Makefiles to determine where the problem is occuring but once you have found an issue, the changes need to be made to the .pro files.
