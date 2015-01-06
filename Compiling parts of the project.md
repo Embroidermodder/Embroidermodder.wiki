@@ -31,7 +31,7 @@ To build only embroidermodder2 and then run the resulting binary:
 
 `cd embroidermodder2`
 
-`cmake`
+`qmake`
 
 `make`
 
