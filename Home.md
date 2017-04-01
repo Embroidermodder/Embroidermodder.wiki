@@ -36,6 +36,7 @@ Links would be nice also and known minimum versions.
 - [X] Kubuntu
 - [X] Mac
 - [X] Debian 7 (Wheezy)
+- [X] Arch Linux
 - [ ] Other(Add your OS specs here)
 
 Bindings
